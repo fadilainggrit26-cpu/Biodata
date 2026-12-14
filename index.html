@@ -1,0 +1,43 @@
+<footer class="py-12 border-t border-white/15">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-6 text-center sm:text-left">
+      <div>
+        <span class="font-serif-display italic text-2xl sm:text-3xl font-bold text-white block">
+          Inggrit Tri Fadila
+        </span>
+        <p class="text-xs text-white/75 mt-1">
+          Mahasiswa Kewirausahaan FEBI UIN Mataram • Mataram, Nusa Tenggara Barat
+        </p>
+      </div>
+
+      <div class="flex flex-wrap justify-center gap-5 text-xs font-medium text-white/85">
+        <a href="#home" class="hover:text-white transition">Beranda</a>
+        <a href="#about" class="hover:text-white transition">Tentang</a>
+        <a href="#journey" class="hover:text-white transition">Pendidikan</a>
+        <a href="#contact" class="hover:text-white transition">Kontak</a>
+      </div>
+
+      <p class="text-xs text-white/70">
+        © 2026 Inggrit Tri Fadila. Seluruh hak cipta dilindungi.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Skrip Pengiriman Form ke WhatsApp -->
+  <script>
+    const waForm = document.getElementById('waForm');
+    if (waForm) {
+      waForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const name = document.getElementById('senderName').value.trim();
+        const topic = document.getElementById('senderTopic').value;
+        const message = document.getElementById('senderMessage').value.trim();
+
+        const text = `Halo Inggrit, saya *${name}*.\nTopik: *${topic}*\n\n${message}`;
+        const url = `https://wa.me/6287865791478?text=${encodeURIComponent(text)}`;
+        window.open(url, '_blank', 'noopener,noreferrer');
+      });
+    }
+  </script>
+
+</body>
+</html>
